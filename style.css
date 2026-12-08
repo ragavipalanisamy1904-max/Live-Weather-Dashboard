@@ -1,0 +1,195 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  min-height: 100vh;
+  padding: 25px 15px;
+  color: #202b3c;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #2457a7;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #687386;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 2px solid #dce3ef;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3478d4;
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #2464c5;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #17478f;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+#message {
+  text-align: center;
+  color: #d33b3b;
+  margin: 12px 0;
+  min-height: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.current-weather {
+  text-align: center;
+  background: linear-gradient(135deg, #d8f3ff, #e8eaff);
+  padding: 25px;
+  border-radius: 18px;
+}
+
+.current-weather h2 {
+  color: #2457a7;
+}
+
+.weather-icon {
+  font-size: 65px;
+  margin: 15px;
+}
+
+#temperature {
+  font-size: 48px;
+  color: #1c4c88;
+}
+
+#description {
+  margin: 10px;
+  color: #52647c;
+  font-size: 18px;
+}
+
+.details {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  margin-top: 25px;
+}
+
+.details span {
+  font-size: 25px;
+}
+
+.details p {
+  margin: 7px 0;
+  color: #66758a;
+}
+
+.forecast-title {
+  margin: 30px 0 15px;
+  color: #2457a7;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.forecast-card {
+  background: #f0f5ff;
+  padding: 15px 8px;
+  text-align: center;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.forecast-card:hover {
+  transform: translateY(-5px);
+  background: #dceaff;
+}
+
+.forecast-card .icon {
+  font-size: 27px;
+  margin: 10px 0;
+}
+
+.forecast-card p {
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #8791a1;
+  font-size: 13px;
+}
+
+@media (max-width: 550px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .details {
+    gap: 25px;
+  }
+}
